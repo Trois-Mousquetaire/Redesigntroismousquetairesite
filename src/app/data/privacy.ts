@@ -4,9 +4,9 @@
 const privacy = {
   "document": "privacy",
   "title": "Privacy Policy",
-  "subtitle": "How Trois Mousquetaires handles your data across NoGrudge, Yu > Fu x Kane, Quotiv, Stack Tower, and Dosewell · GDPR & CCPA/CPRA compliant · Last updated 1 November 2026",
-  "version": 13,
-  "lastUpdated": "2026-11-10",
+  "subtitle": "How Trois Mousquetaires handles your data across NoGrudge, Yu > Fu x Kane, Quotiv, Stack Tower, and Dosewell · GDPR & CCPA/CPRA compliant · Last updated 28 December 2026",
+  "version": 14,
+  "lastUpdated": "2026-12-28",
   "locale": "en",
   "sections": [
     {
@@ -183,6 +183,10 @@ const privacy = {
         {
           "type": "bullet",
           "text": "Advertising identifier and ad delivery data: your device's advertising identifier (Android Advertising ID, or IDFA on iOS where permitted), IP address, device and app information, and ad interaction data, collected by Google AdMob to serve interstitial and rewarded ads. See Section 9."
+        },
+        {
+          "type": "bullet",
+          "text": "Usage data (from version 1.5.7): how often and how long the App is opened, which levels are won or lost, a random ID for that installation of the App, device model, operating system version, App version, language, and approximate location (country or city) that Google derives from your IP address. Google Analytics for Firebase collects this so we can see how many players come back and which levels are too hard. It does NOT include your name, email address, or advertising identifier, we do not use it for advertising, and we keep individual records for no more than 14 months. In the EEA, UK, and Switzerland it is collected only if you agree in the consent prompt, and you can change your choice at any time from Settings → Ad privacy options. Elsewhere it is on by default; uninstalling the App stops it."
         },
         {
           "type": "p",
@@ -384,7 +388,7 @@ const privacy = {
         },
         {
           "type": "bullet",
-          "text": "Consent: for personalized advertising in NoGrudge, Quotiv, and Yu > Fu x Kane, for analytics cookies on this website, and for marketing messages. Our Apps are not directed at children under 13, and teenagers below their country's age of digital consent should not consent themselves — see Section 16. You may withdraw consent at any time, and withdrawal is as easy as giving it."
+          "text": "Consent: for personalized advertising in NoGrudge, Quotiv, and Yu > Fu x Kane, for usage analytics in Yu > Fu x Kane where consent is required, for analytics cookies on this website, and for marketing messages. Our Apps are not directed at children under 13, and teenagers below their country's age of digital consent should not consent themselves — see Section 16. You may withdraw consent at any time, and withdrawal is as easy as giving it."
         },
         {
           "type": "bullet",
@@ -503,6 +507,10 @@ const privacy = {
         {
           "type": "bullet",
           "text": "Google AdMob: advertising delivery and measurement in NoGrudge, Yu > Fu x Kane, Quotiv, and Stack Tower (Dosewell has no ads). Google acts as an independent controller for this processing, not as our processor."
+        },
+        {
+          "type": "bullet",
+          "text": "Google Analytics for Firebase: usage measurement in Yu > Fu x Kane (from version 1.5.7) only. Google processes this data for us."
         },
         {
           "type": "bullet",

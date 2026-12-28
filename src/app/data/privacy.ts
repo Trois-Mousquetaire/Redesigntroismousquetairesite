@@ -190,7 +190,7 @@ const privacy = {
         },
         {
           "type": "p",
-          "text": "Yu > Fu x Kane: what we do not collect — Yu > Fu x Kane does NOT use push notifications, does NOT integrate a crash-reporting SDK, and does NOT collect contacts, location, camera, or microphone data."
+          "text": "Yu > Fu x Kane: what we do not collect — Yu > Fu x Kane does NOT use push notifications, does NOT integrate a crash-reporting SDK, and does NOT collect contacts, precise location, camera, or microphone data. Google AdMob, which shows the ads, collects its own data, including crash and performance data — see Section 9."
         },
         {
           "type": "p",
@@ -346,7 +346,7 @@ const privacy = {
         },
         {
           "type": "bullet",
-          "text": "Device and app information, and your interactions with ads shown to you."
+          "text": "Device and app information, crash and performance data, and your interactions with the App and with ads shown to you."
         },
         {
           "type": "bullet",

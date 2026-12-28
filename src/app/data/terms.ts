@@ -4,9 +4,9 @@
 const terms = {
   "document": "terms",
   "title": "Terms of Service",
-  "subtitle": "The rules for using NoGrudge, Yu > Fu x Kane, Quotiv, and Stack Tower · Last updated 25 October 2026",
-  "version": 6,
-  "lastUpdated": "2026-11-10",
+  "subtitle": "The rules for using NoGrudge, Yu > Fu x Kane, Quotiv, and Stack Tower · Last updated 28 December 2026",
+  "version": 7,
+  "lastUpdated": "2026-12-28",
   "locale": "en",
   "sections": [
     {
@@ -135,7 +135,7 @@ const terms = {
       "blocks": [
         {
           "type": "p",
-          "text": "NoGrudge, Yu > Fu x Kane, and Quotiv require an account. Stack Tower uses Google Play Games sign-in for leaderboards and cloud save. Where an account is used, you agree to:"
+          "text": "NoGrudge and Quotiv require an account. In Yu > Fu x Kane an account is optional from version 1.5.7. Stack Tower uses Google Play Games sign-in for leaderboards and cloud save. Where an account is used, you agree to:"
         },
         {
           "type": "bullet",
